@@ -1,0 +1,20 @@
+html[dir="rtl"] { direction:rtl; }
+html[dir="rtl"] .primary-nav a::after { transform-origin:left; }
+html[dir="rtl"] .primary-nav a:hover::after, html[dir="rtl"] .primary-nav a.active::after { transform-origin:right; }
+html[dir="rtl"] .mobile-menu-nav a:hover { transform:translateX(-12px); }
+html[dir="rtl"] .metric { border-right:0; border-left:1px solid var(--line); }
+html[dir="rtl"] .metric:last-child { border-left:0; }
+html[dir="rtl"] .residence-card-top, html[dir="rtl"] .card-actions, html[dir="rtl"] .article-meta { direction:rtl; }
+html[dir="rtl"] .material-track { padding-right:0; padding-left:6vw; }
+html[dir="rtl"] .process-step { margin:-1px -1px 0 0; }
+html[dir="rtl"] .process-step::after { right:auto; left:1rem; border-right:0; border-left:1px solid var(--line); }
+html[dir="rtl"] .project-fact { border-right:0; border-left:1px solid var(--line); }
+html[dir="rtl"] .floorplan-controls { border-right:0; border-left:1px solid var(--line); }
+html[dir="rtl"] .floorplan-controls button, html[dir="rtl"] .compare-table th, html[dir="rtl"] .compare-table td, html[dir="rtl"] .spec-trigger, html[dir="rtl"] .faq-button { text-align:right; }
+html[dir="rtl"] .floor::before { transform-origin:right; }
+html[dir="rtl"] .contact-path { border-right:0; border-left:1px solid var(--line); }
+html[dir="rtl"] .sticky-actions a { border-right:0; border-left:1px solid rgba(255,255,255,.14); }
+html[dir="rtl"] .btn-luxe, html[dir="rtl"] .link-luxe { letter-spacing:0; }
+@media (max-width:1200px){ html[dir="rtl"] .metric:nth-child(2){border-left:0;} }
+@media (max-width:991px){ html[dir="rtl"] .floorplan-controls{border-left:0;} }
+@media (max-width:767px){ html[dir="rtl"] .contact-path{border-left:0;} html[dir="rtl"] .metric{border-left:0;} }

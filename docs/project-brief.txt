@@ -1,0 +1,2021 @@
+# MASTER WEBSITE DEVELOPMENT PROMPT
+
+## Avia Real Estate Development — أفيا للتطوير العقاري
+
+Create a complete, highly premium, bilingual, multi-page demo website for **Avia Real Estate Development — أفيا للتطوير العقاري**, a luxury residential real-estate developer based in Riyadh, Saudi Arabia.
+
+The website must position Avia as a sophisticated, design-led, internationally credible Saudi real-estate developer. It must communicate architectural excellence, premium living, construction quality, modern Saudi lifestyles, privacy, comfort, and long-term property value.
+
+This must not look like a typical real-estate template.
+
+The final experience should feel comparable to premium international property developers, luxury architectural studios, boutique hospitality brands, and high-end editorial property publications. The design must blend:
+
+* Contemporary Riyadh city life
+* Modern architecture
+* Natural materials
+* Refined Saudi living
+* Luxury residential interiors
+* Architectural precision
+* Urban modernity
+* Privacy and exclusivity
+* Warm hospitality
+* Investment confidence
+
+The website must feel like a carefully art-directed digital experience, not merely a catalogue of properties.
+
+---
+
+# 1. Core objective
+
+Build a bilingual English and Arabic website that:
+
+* Strengthens Avia’s premium brand positioning
+* Showcases completed, current, and upcoming developments
+* Presents each project as a distinctive lifestyle experience
+* Builds buyer and investor confidence
+* Demonstrates construction quality and attention to detail
+* Generates qualified enquiries
+* Encourages private viewing appointments
+* Supports brochure downloads
+* Makes WhatsApp and direct contact effortless
+* Establishes Avia as a serious premium developer in Riyadh
+* Creates a strong emotional connection between architecture, lifestyle, location, and ownership
+
+The website must serve both brand-building and lead-generation purposes.
+
+---
+
+# 2. Required technologies
+
+Use:
+
+* Semantic HTML5
+* Modern CSS3
+* JavaScript ES6+
+* Latest stable Bootstrap 5.x version
+* GSAP
+* GSAP ScrollTrigger
+* GSAP Flip where appropriate
+* GSAP Observer where appropriate
+* Lenis or an equivalent lightweight smooth-scroll solution
+* Swiper.js only where a sophisticated carousel is genuinely required
+* SplitType or an equivalent lightweight solution for premium text animation
+* Native IntersectionObserver for performance-friendly secondary animations
+
+Do not use React, Vue, Angular, jQuery, or a heavy front-end framework.
+
+The project must be cleanly structured, production-ready, easy to edit, and suitable for later WordPress or CMS integration.
+
+---
+
+# 3. Design reference direction
+
+Study premium references from Pinterest and international platforms using search directions such as:
+
+* Luxury real-estate developer website
+* Premium architecture studio website
+* High-end residential property website
+* Editorial real-estate web design
+* Luxury property development website
+* Modern Saudi real-estate branding
+* Minimal architecture portfolio website
+* Award-winning property developer website
+* Luxury hospitality digital experience
+* Premium architectural storytelling website
+* Dark luxury website design
+* Modern urban residential branding
+* Swiss editorial architecture layout
+* Immersive real-estate website
+* Cinematic property website
+
+Take inspiration from the sophistication, spacing, typography, storytelling, transitions, and visual hierarchy of leading international developers and architecture studios.
+
+Do not directly copy any existing website or Pinterest layout.
+
+The final design must be original and specifically created for Avia.
+
+Do not reuse layouts, component structures, hero styles, card designs, animation patterns, orbit sections, marquees, horizontal cards, tab structures, feature stacks, or decorative effects from any previous demo website.
+
+Every major section must have its own visual identity while remaining part of one cohesive design system.
+
+---
+
+# 4. Brand personality
+
+The brand should feel:
+
+* Premium
+* Architectural
+* Refined
+* Confident
+* Exclusive
+* Modern
+* Sophisticated
+* Calm
+* Trustworthy
+* Precise
+* Contemporary Saudi
+* Internationally credible
+* Minimal but not empty
+* Luxurious but not flashy
+* Emotional but not exaggerated
+
+Avoid:
+
+* Cheap gold gradients
+* Generic property templates
+* Overused glassmorphism
+* Excessive neon effects
+* Repetitive cards
+* Generic icon grids
+* Ordinary Bootstrap layouts
+* Crowded interfaces
+* Stock-template styling
+* Excessive rounded corners
+* Fake luxury effects
+* Random animations without meaning
+* Overuse of black and gold without architectural balance
+
+---
+
+# 5. Visual concept
+
+Create a design concept based on:
+
+## “Designed Around Life”
+
+The visual language should show how architecture, light, material, privacy, and location come together to shape everyday living.
+
+Use a combination of:
+
+* Cinematic architectural photography
+* Full-screen project films
+* Large editorial typography
+* Sophisticated asymmetric layouts
+* Architectural grid lines
+* Floor-plan-inspired graphical elements
+* Thin measurement lines
+* Numbered project systems
+* Oversized location names
+* Elegant project timelines
+* Material close-ups
+* Soft natural shadows
+* Controlled dark and light transitions
+* Minimal line icons
+* Subtle gold, bronze, stone, sand, and warm-grey details
+* High-contrast monochrome moments
+* City lights and Riyadh skyline imagery
+* Warm interior photography
+* Landscaping and natural-light visuals
+* High-resolution exterior renders
+
+The website should move between dark cinematic sections and light editorial sections.
+
+It must not remain entirely black.
+
+Use visual contrast to create rhythm:
+
+* Dark charcoal for exclusivity
+* Warm ivory for editorial clarity
+* Stone grey for architectural balance
+* Muted bronze or champagne for premium accents
+* Deep olive or desert green as a subtle secondary accent
+* Natural sand tones inspired by Riyadh
+* Clean white for spacious project information
+
+---
+
+# 6. Suggested colour system
+
+Use a sophisticated palette inspired by premium materials.
+
+Primary colours:
+
+* Obsidian Black: `#111111`
+* Architectural Charcoal: `#1B1B1A`
+* Warm Ivory: `#F3F0E9`
+* Soft Stone: `#D8D2C7`
+* Pure White: `#FFFFFF`
+
+Accent colours:
+
+* Muted Champagne: `#B69A68`
+* Brushed Bronze: `#8E7650`
+* Desert Sand: `#C8B89E`
+* Deep Olive: `#3F463A`
+
+Text colours:
+
+* Primary Dark Text: `#171716`
+* Secondary Dark Text: `#65625D`
+* Primary Light Text: `#F7F4ED`
+* Secondary Light Text: `#BDB8AE`
+
+Avoid bright yellow-gold and metallic-looking CSS gradients.
+
+Use bronze or champagne sparingly for dividers, hover lines, numbers, buttons, project labels, and selected navigation states.
+
+---
+
+# 7. Typography
+
+Use premium Google Fonts.
+
+## English typography
+
+Use:
+
+* **Cormorant Garamond** or **Bodoni Moda** for selected luxury editorial headlines
+* **Manrope** for navigation, body copy, buttons, labels, forms, project information, and interface elements
+
+The serif font should be used selectively for emotional statements, project introductions, large quotations, and luxury editorial headings.
+
+Do not use serif fonts for every heading.
+
+## Arabic typography
+
+Use:
+
+* **IBM Plex Sans Arabic** for body copy and interface elements
+* **Noto Kufi Arabic** or **Alexandria** for selected headings and architectural labels
+
+Arabic typography must be carefully sized, spaced, and balanced. Do not simply apply the same English font sizes to Arabic.
+
+Use professional Saudi Arabic appropriate for premium websites. The Arabic should sound natural, polished, confident, and locally relevant without becoming too informal or using excessive slang.
+
+Arabic content must not feel like a direct machine translation.
+
+---
+
+# 8. Bilingual and RTL requirements
+
+The website must support:
+
+* English LTR
+* Arabic RTL
+* A clearly visible language switcher
+* Smooth language transition
+* Correct document direction
+* Mirrored layouts where appropriate
+* Correct arrow direction
+* RTL-aware sliders
+* RTL-aware breadcrumbs
+* RTL-aware animations
+* RTL-aware forms
+* RTL-aware project timelines
+* RTL-aware number and label positioning
+* Proper Arabic font loading
+* Correct alignment of menus, dropdowns, buttons, and pagination
+
+Store all interface content in structured JavaScript translation objects or JSON-like language files so the content can later be migrated to a CMS.
+
+The language selector must preserve the current page whenever possible.
+
+---
+
+# 9. Header and navigation
+
+Create a premium adaptive header.
+
+## Desktop header
+
+The desktop header should include:
+
+* Avia logo
+* Home
+* About Avia
+* Projects
+* Locations
+* Quality
+* Insights
+* Contact
+* Language switcher
+* “Book a Private Viewing” CTA
+
+The header should initially appear transparent over the hero.
+
+On scrolling:
+
+* Transform into a compact architectural navigation bar
+* Add a subtle background blur or solid ivory/charcoal surface
+* Reduce logo size
+* Animate menu spacing
+* Maintain premium readability
+
+Add a refined full-screen menu experience for selected screen sizes.
+
+The expanded menu can include:
+
+* Large project image preview
+* Project availability indicator
+* Featured development
+* Riyadh contact information
+* Social links
+* Current local time in Riyadh
+* Private viewing CTA
+
+## Mobile navigation
+
+Create a fully custom mobile menu rather than relying on the default Bootstrap collapse appearance.
+
+The mobile menu should include:
+
+* Large animated typography
+* Current featured project visual
+* Language selector
+* Contact shortcuts
+* WhatsApp
+* Private viewing CTA
+
+The mobile menu must be smooth, accessible, and body-scroll locked while open.
+
+---
+
+# 10. Required website pages
+
+Build the following complete pages:
+
+1. Home
+2. About Avia
+3. Projects Listing
+4. Individual Project Detail
+5. Locations
+6. Quality and Standards
+7. Lifestyle
+8. Investment and Ownership
+9. News and Insights
+10. Individual Article
+11. Contact
+12. Book a Private Viewing
+13. Customer Care and Maintenance
+14. Privacy Policy
+15. Terms and Conditions
+16. Custom 404 Page
+
+Also prepare reusable components for future pages such as:
+
+* New development launch
+* Sold-out project
+* Under-construction project
+* Completed project
+* Property comparison
+* Download centre
+* Customer portal
+
+---
+
+# 11. Homepage structure
+
+The homepage should be a highly immersive brand and project journey.
+
+## Section 1: Cinematic hero experience
+
+Create a full-viewport cinematic hero using a high-quality Avia project video, architectural footage, or a carefully selected luxury Riyadh residential video.
+
+Include:
+
+* Avia logo or monogram
+* Main headline
+* Supporting statement
+* Featured project information
+* Location
+* Project status
+* Two CTAs
+* Scroll indicator
+* Project counter
+* Sound-control option if video contains ambient audio
+
+Suggested English headline:
+
+**Architecture shaped around the way you live.**
+
+Suggested Arabic headline:
+
+**عمارة مصممة حول أسلوب حياتك.**
+
+Suggested supporting English copy:
+
+“Avia creates considered residential environments in Riyadh where contemporary architecture, enduring quality and everyday comfort come together.”
+
+Suggested Arabic copy:
+
+“في أفيا نطوّر مجتمعات سكنية مدروسة في الرياض، تجمع بين العمارة العصرية، وجودة التنفيذ، وراحة الحياة اليومية.”
+
+CTAs:
+
+* Explore Developments
+* Book a Private Viewing
+
+Animation:
+
+* Cinematic reveal
+* Masked video transition
+* Split-text entrance
+* Slow image scale
+* Architectural lines drawing into view
+* Project data appearing in sequence
+* Scroll-driven transition into the next section
+
+Do not use a basic fade-in hero.
+
+---
+
+## Section 2: Brand manifesto
+
+Create a large editorial section introducing Avia’s philosophy.
+
+Use oversized typography with short statements such as:
+
+* Places designed beyond expectation
+* Quality felt in every detail
+* Homes shaped around real life
+* Contemporary living with lasting value
+
+Mix large text with architectural close-up imagery.
+
+Animation:
+
+* Scroll-triggered word emphasis
+* Selected words transition from outline to solid
+* Image mask expands as the user scrolls
+* A thin architectural line follows the reading progress
+
+---
+
+## Section 3: Avia at a glance
+
+Present company metrics such as:
+
+* 15+ developments
+* 128+ residential units
+* 23,000+ square metres developed
+* 384+ residents
+
+Do not show these as ordinary statistic cards.
+
+Create a spatial architectural composition using:
+
+* Large numbers
+* Measured grid lines
+* Project silhouettes
+* Building elevations
+* Subtle map coordinates
+* Animated counters
+
+Add explanatory context to each number.
+
+---
+
+## Section 4: Featured developments
+
+Show selected developments such as:
+
+* Avia 8 — Al Yasmeen
+* Avia 7 — Al Narjis
+* Avia 5 — Al Yasmeen
+* Sidra — Al Narjis
+* Irqah development
+
+Create a cinematic project showcase.
+
+Each project should include:
+
+* Project number
+* Project name
+* District
+* Status
+* Unit types
+* Area range
+* Starting price placeholder
+* Completion status
+* Short concept statement
+* Project image or video
+* View project CTA
+
+Use a distinctive scroll interaction such as:
+
+* Sticky project information
+* Full-screen image transitions
+* Project names changing with scroll
+* Scroll-progress indicator
+* Image masking inspired by building façades
+
+Do not use a standard card carousel.
+
+---
+
+## Section 5: Available residences
+
+Create a conversion-focused section for currently available units.
+
+Include filters for:
+
+* Location
+* Project
+* Unit type
+* Bedrooms
+* Area
+* Status
+* Budget
+
+Display a limited number of premium property result cards.
+
+Each card should show:
+
+* Project
+* District
+* Unit number
+* Bedrooms
+* Bathrooms
+* Area
+* Floor
+* Availability
+* Starting price
+* View details
+* Enquire
+
+Use sample data where information is unavailable, clearly marked as demo data.
+
+---
+
+## Section 6: Architecture and design philosophy
+
+Explain Avia’s approach to:
+
+* Natural light
+* Privacy
+* Space planning
+* Material selection
+* Façade composition
+* Landscape integration
+* Functional circulation
+* Contemporary Saudi living
+
+Use an interactive layered composition.
+
+Possible interaction:
+
+* A building façade image divided into selectable zones
+* Hover or click to reveal material, window, privacy, lighting, and landscape details
+* Floor-plan lines animate around the selected point
+* Mobile version becomes a swipeable detail sequence
+
+---
+
+## Section 7: The quality behind every detail
+
+Show close-up material visuals:
+
+* Natural stone
+* Wood
+* Doors
+* Lighting
+* Kitchens
+* Bathrooms
+* Glass
+* Insulation
+* Air conditioning
+* Smart-home systems
+* Landscaping
+* Safety systems
+
+Use macro photography and highly detailed captions.
+
+Animation:
+
+* Scroll-driven image crops
+* Material labels following pointer movement
+* Horizontal material gallery
+* Subtle depth movement
+* Interactive comparison between concept, material, and finished result
+
+---
+
+## Section 8: Designed for Riyadh living
+
+Create a lifestyle-focused section around modern life in Riyadh.
+
+Include:
+
+* Family comfort
+* Privacy
+* Hosting guests
+* Natural daylight
+* Connected neighborhoods
+* Nearby services
+* Calm interiors
+* Outdoor spaces
+* Smart living
+* Parking convenience
+
+Use a mix of residential interiors, families, city evenings, landscape details, and modern Riyadh visuals.
+
+The visual style should remain sophisticated and not resemble generic lifestyle advertising.
+
+---
+
+## Section 9: Explore our locations
+
+Create a custom interactive Riyadh map highlighting:
+
+* Al Narjis
+* Al Yasmeen
+* Irqah
+* Future project locations
+
+Each selected location should reveal:
+
+* Featured projects
+* Nearby landmarks
+* Travel distances
+* Neighborhood character
+* Schools
+* Retail
+* Roads
+* Parks
+* Lifestyle advantages
+
+Use an elegant dark map with minimal labels and champagne location markers.
+
+Animation:
+
+* Map path tracing
+* District labels emerging from coordinates
+* Project previews appearing on hover
+* Mobile accordion/map hybrid
+
+Do not use a plain embedded Google Map for the main presentation.
+
+A Google Map may be included inside the project contact or directions section.
+
+---
+
+## Section 10: Project film
+
+Create a cinematic full-width video section.
+
+Include:
+
+* Architectural film
+* Minimal text
+* Play/pause control
+* Mute/unmute control
+* Optional full-screen mode
+* Project title
+* Film duration
+
+Use scroll-triggered cinematic expansion from a contained frame to full viewport.
+
+---
+
+## Section 11: From vision to residence
+
+Create a project-development process section.
+
+Stages may include:
+
+1. Site selection
+2. Market understanding
+3. Architectural concept
+4. Engineering development
+5. Material selection
+6. Construction
+7. Quality inspection
+8. Handover
+9. Customer care
+
+Do not use a standard vertical timeline.
+
+Create a visual experience inspired by architectural plans, development drawings, and construction stages.
+
+Each stage should have a unique media type:
+
+* Sketch
+* Plan
+* Material board
+* Site footage
+* Render
+* Finished residence
+* Handover image
+
+---
+
+## Section 12: Living stories
+
+Create a premium testimonials and resident-experience section.
+
+Use:
+
+* Resident quotes
+* Handover moments
+* Short video testimonials
+* Customer satisfaction statements
+* Community photography
+
+Avoid ordinary quote cards.
+
+Use large editorial quotations with subtle motion and portrait or residence imagery.
+
+---
+
+## Section 13: Construction progress
+
+Create an interactive progress section showing:
+
+* Project name
+* Progress percentage
+* Current milestone
+* Last update
+* Expected completion
+* Latest site images
+* Monthly progress timeline
+
+Allow switching between projects.
+
+Use progress visuals inspired by construction elevations and floor stacking.
+
+---
+
+## Section 14: Latest insights
+
+Show articles such as:
+
+* Buying a home in Riyadh
+* Understanding real-estate transaction tax
+* Choosing between Al Narjis and Al Yasmeen
+* What to inspect before property handover
+* Understanding off-plan property
+* How architecture affects everyday comfort
+* Property ownership and investment in Saudi Arabia
+
+Use an editorial magazine-style layout rather than a generic blog grid.
+
+---
+
+## Section 15: Private viewing CTA
+
+Create a premium lead-generation section.
+
+Suggested English headline:
+
+**Experience the space before you make it yours.**
+
+Suggested Arabic headline:
+
+**اكتشف المساحة قبل ما تصبح بيتك.**
+
+Include:
+
+* Book private viewing
+* Request a callback
+* Download brochure
+* WhatsApp sales advisor
+
+Use a refined property visual, minimal form fields, and a strong sense of exclusivity.
+
+---
+
+## Section 16: Premium footer
+
+The footer should include:
+
+* Large Avia wordmark
+* Short brand statement
+* Navigation
+* Projects
+* Locations
+* Contact
+* WhatsApp
+* Instagram
+* LinkedIn
+* X
+* Privacy
+* Terms
+* Customer care
+* Newsletter
+* Riyadh address
+* Saudi contact number
+* Email
+* Language selector
+
+Add a large animated closing statement or monogram.
+
+The footer should feel like a final brand moment rather than a utility area.
+
+---
+
+# 12. About Avia page
+
+Create an editorial, cinematic company story.
+
+Include:
+
+## Hero
+
+* Architectural footage
+* Company statement
+* Riyadh location
+* Year established placeholder if unavailable
+
+## Company introduction
+
+Explain that Avia develops residential environments that respond to people’s aspirations, not only their basic housing needs.
+
+## Vision
+
+Present the brand vision around:
+
+* Better living
+* Meaningful design
+* Quality
+* Long-term value
+* Contemporary Saudi lifestyles
+
+## Mission
+
+Explain how Avia combines:
+
+* Architecture
+* Engineering
+* Execution
+* Material quality
+* Location
+* Customer experience
+
+## Brand values
+
+Present values such as:
+
+* Considered design
+* Enduring quality
+* Responsibility
+* Transparency
+* Customer focus
+* Precision
+* Innovation
+
+Do not use six generic icon cards.
+
+Create an interactive value experience with large statements and supporting imagery.
+
+## Company journey
+
+Show key milestones, completed developments, units delivered, districts entered, and future vision.
+
+## Leadership or team
+
+Include placeholders for:
+
+* Leadership
+* Architects
+* Engineers
+* Project managers
+* Customer-care team
+
+Use professional monochrome portraits or architectural team imagery.
+
+## Partners
+
+Present:
+
+* Architects
+* Consultants
+* Contractors
+* Material suppliers
+* Financing partners
+* Technology partners
+
+## Closing brand film
+
+End with a cinematic company film and project CTA.
+
+---
+
+# 13. Projects listing page
+
+Create a highly interactive project-discovery experience.
+
+Include:
+
+* Hero with project count
+* Filter and sort system
+* Map/list toggle
+* Available
+* Under construction
+* Completed
+* Sold out
+* Upcoming
+* District filter
+* Unit-type filter
+* Budget filter
+* Area filter
+
+Project entries should include:
+
+* Project name
+* District
+* Status
+* Main image
+* Unit types
+* Area range
+* Completion
+* Availability
+* Short description
+* View project
+* Book viewing
+
+Use an asymmetric architectural grid.
+
+On hover:
+
+* Reveal additional image
+* Animate project coordinates
+* Show project status
+* Shift project title
+* Display quick enquiry action
+
+On mobile, use a clean vertical experience with touch-friendly filters.
+
+---
+
+# 14. Individual project detail page
+
+Create a premium project microsite experience.
+
+Each project detail page should include:
+
+## Project hero
+
+* Full-screen video or render
+* Project name
+* District
+* Status
+* Completion
+* Starting price placeholder
+* Main CTA
+* Brochure download
+
+## Project introduction
+
+* Architectural concept
+* Lifestyle promise
+* Project story
+
+## Project facts
+
+* Plot area
+* Built-up area
+* Units
+* Floors
+* Unit types
+* Bedrooms
+* Area range
+* Parking
+* Completion
+* Availability
+
+Ensure no empty values such as “0 m²” appear.
+
+Use “Information available upon request” when verified information is unavailable.
+
+## Cinematic gallery
+
+Include:
+
+* Exterior
+* Lobby
+* Living room
+* Bedroom
+* Kitchen
+* Bathroom
+* Landscape
+* Night view
+* Material details
+
+Use a combination of:
+
+* Full-width images
+* Editorial split layouts
+* Immersive gallery
+* Lightbox
+* Before/after where relevant
+
+## Interactive floor plans
+
+Allow the user to:
+
+* Select building
+* Select floor
+* Select unit
+* View area
+* View bedrooms
+* View availability
+* Download plan
+* Enquire about the selected unit
+
+Use sample floor-plan data for the demo.
+
+## Unit comparison
+
+Compare two or three units by:
+
+* Area
+* Bedrooms
+* Bathrooms
+* Floor
+* Balcony
+* Parking
+* Orientation
+* Price
+* Availability
+
+## Features and specifications
+
+Group into:
+
+* Architecture
+* Interiors
+* Kitchens
+* Bathrooms
+* Comfort
+* Technology
+* Safety
+* Parking
+* Landscaping
+* Sustainability
+
+## Material palette
+
+Show project-specific materials and finishes.
+
+## Location and surroundings
+
+Include:
+
+* Interactive map
+* Nearby landmarks
+* Travel times
+* Neighborhood description
+* Road access
+
+## Construction progress
+
+Include timeline, gallery, progress percentage, and latest update.
+
+## Downloads
+
+* Project brochure
+* Floor plans
+* Specification sheet
+* Location map
+
+## Enquiry
+
+Create a project-specific form with the selected project automatically filled.
+
+## Sticky conversion bar
+
+On desktop and mobile, include a non-intrusive sticky action bar:
+
+* Enquire
+* WhatsApp
+* Download brochure
+* Book viewing
+
+---
+
+# 15. Locations page
+
+Create a location-led exploration of Riyadh.
+
+Include:
+
+* Riyadh city introduction
+* Interactive district map
+* Al Narjis
+* Al Yasmeen
+* Irqah
+* Future districts
+* Project count per district
+* Lifestyle photography
+* Neighborhood characteristics
+* Connectivity
+* Nearby facilities
+* Featured developments
+
+Use immersive city photography, drone footage, and subtle map animations.
+
+The page should communicate why Avia carefully selects its locations.
+
+---
+
+# 16. Quality and standards page
+
+Create a detailed page that proves Avia’s quality rather than merely claiming it.
+
+Include:
+
+* Quality philosophy
+* Design review
+* Engineering coordination
+* Material approval
+* Supplier selection
+* Construction supervision
+* Testing
+* Snagging
+* Handover inspection
+* Warranty
+* Customer care
+
+Add detailed categories:
+
+* Structural quality
+* Thermal insulation
+* Waterproofing
+* Sound insulation
+* Electrical systems
+* Plumbing
+* Air conditioning
+* Fire and safety
+* Smart-home readiness
+* Windows and glazing
+* Doors and hardware
+* Kitchens and sanitaryware
+
+Create interactive technical diagrams and annotated material images.
+
+---
+
+# 17. Lifestyle page
+
+Present the emotional benefit of owning an Avia residence.
+
+Include:
+
+* Morning light
+* Family living
+* Private spaces
+* Hosting
+* Calm interiors
+* Outdoor connection
+* Smart comfort
+* Neighborhood convenience
+* Evening atmosphere
+* Personal wellbeing
+
+Use editorial storytelling and cinematic media.
+
+Keep the page refined and realistic. Avoid artificial lifestyle clichés.
+
+---
+
+# 18. Investment and ownership page
+
+Create a useful information page for buyers and investors.
+
+Include:
+
+* Why Riyadh
+* Why selected neighborhoods
+* Long-term property value
+* Quality and resale confidence
+* Buying process
+* Financing overview
+* Off-plan versus completed units
+* Ownership FAQs
+* Documentation required
+* Real-estate transaction tax overview
+* Viewing and reservation process
+
+Do not make guaranteed investment-return claims.
+
+Clearly mark legal and financial information as general guidance and recommend professional advice.
+
+---
+
+# 19. News and insights page
+
+Create a premium editorial publication experience.
+
+Categories:
+
+* Market insights
+* Buying guides
+* Architecture
+* Project updates
+* Company news
+* Riyadh living
+* Construction progress
+* Ownership guidance
+
+Include:
+
+* Featured article
+* Search
+* Category filter
+* Reading time
+* Publication date
+* Related project
+* Newsletter signup
+
+The individual article page should include:
+
+* Reading progress
+* Large cover visual
+* Author
+* Date
+* Share options
+* Table of contents
+* Related articles
+* Relevant project CTA
+
+---
+
+# 20. Contact page
+
+Create a refined, useful contact experience.
+
+Include:
+
+* Sales enquiries
+* General enquiries
+* Customer care
+* Maintenance
+* Partnership enquiries
+* Careers placeholder
+* Riyadh office
+* Phone
+* Email
+* WhatsApp
+* Map
+* Office hours
+
+Use separate contact paths instead of one generic form.
+
+Include form validation and clear success/error states.
+
+---
+
+# 21. Book a private viewing page
+
+Create a high-conversion booking flow.
+
+Fields:
+
+* Full name
+* Mobile number
+* Email
+* Preferred project
+* Preferred unit type
+* Budget range
+* Purchase timeframe
+* Cash or financing
+* Preferred date
+* Preferred time
+* Number of attendees
+* Message
+* Preferred contact method
+
+Create a multi-step experience:
+
+1. Select project
+2. Select preference
+3. Select date and time
+4. Enter contact details
+5. Confirmation
+
+Add a premium booking summary before submission.
+
+---
+
+# 22. Customer care and maintenance page
+
+Create a customer-focused page with:
+
+* Maintenance request
+* Warranty enquiry
+* Handover support
+* Emergency issue
+* General customer-care enquiry
+* Request tracking placeholder
+* FAQ
+* Contact number
+
+Maintenance form fields:
+
+* Resident name
+* Mobile number
+* Project
+* Unit number
+* Request category
+* Urgency
+* Description
+* Preferred visit time
+* Image upload placeholder
+
+Clearly separate sales from customer-care communication.
+
+---
+
+# 23. Content strategy
+
+Use the current Avia website and Instagram as content references.
+
+Retain useful facts such as:
+
+* Riyadh-based residential development
+* Developments in Al Narjis
+* Developments in Al Yasmeen
+* Irqah development
+* More than 15 developments
+* More than 128 residential units
+* More than 23,000 square metres developed
+* More than 384 residents
+* Focus on luxury, quality, modernity, privacy, and lifestyle
+
+Improve all existing content.
+
+Do not blindly copy weak, repetitive, or generic wording.
+
+Replace broad claims with specific, meaningful language.
+
+Instead of:
+
+“Luxury and quality in every detail.”
+
+Use:
+
+“From the alignment of the façade to the materials you touch every day, every decision is considered to create a residence that feels refined, functional and enduring.”
+
+Create original project descriptions based on architecture, location, lifestyle, and quality.
+
+Where verified information is unavailable:
+
+* Use clear placeholders
+* Label figures as demo content
+* Never invent permits, licence numbers, construction partners, prices, completion dates, or legal claims as confirmed facts
+
+---
+
+# 24. Arabic content tone
+
+Arabic must be:
+
+* Professional
+* Modern
+* Natural
+* Suitable for Saudi websites
+* Premium
+* Easy to understand
+* Confident
+* Customer-focused
+
+Avoid literal translations.
+
+Examples:
+
+English:
+
+“Explore residences created for modern life in Riyadh.”
+
+Arabic:
+
+“اكتشف مساكن صُممت لتواكب أسلوب الحياة العصري في الرياض.”
+
+English:
+
+“Book a private viewing.”
+
+Arabic:
+
+“احجز موعد معاينة خاصة.”
+
+English:
+
+“Quality you can see. Comfort you can feel.”
+
+Arabic:
+
+“جودة تلاحظها، وراحة تعيشها.”
+
+English:
+
+“Designed around the way you live.”
+
+Arabic:
+
+“مصمم حول أسلوب حياتك.”
+
+English:
+
+“Speak with a property advisor.”
+
+Arabic:
+
+“تواصل مع مستشار عقاري.”
+
+Use Saudi-friendly terms such as:
+
+* وحدة سكنية
+* مشروع سكني
+* معاينة خاصة
+* مستشار عقاري
+* مخطط الوحدة
+* تفاصيل المشروع
+* الوحدات المتاحة
+* قيد الإنشاء
+* مكتمل
+* الحي
+* التشطيبات
+* جودة التنفيذ
+* خدمة ما بعد البيع
+
+---
+
+# 25. Animation direction
+
+Every section should have a purposeful and unique animation.
+
+Do not repeat the same fade-up effect throughout the website.
+
+Possible animation language:
+
+## Hero
+
+* Cinematic mask reveal
+* Video scale
+* Split headline animation
+* Architectural line drawing
+
+## Brand manifesto
+
+* Word-by-word emphasis
+* Outline-to-solid typography
+* Scroll-linked text transformation
+
+## Statistics
+
+* Large number build-up
+* Grid-line construction
+* Counter animation
+* Elevation drawing
+
+## Projects
+
+* Sticky scroll
+* Image curtain transitions
+* Project title morphing
+* Background colour transition
+
+## Quality
+
+* Interactive hotspot reveal
+* Technical line tracing
+* Material image crop animation
+
+## Locations
+
+* Map path animation
+* Coordinate markers
+* Project previews
+* District transitions
+
+## Process
+
+* Blueprint drawing
+* Stage-to-stage morphing
+* Floor-plan animation
+
+## Gallery
+
+* Parallax cropping
+* Image expansion
+* Horizontal scroll
+* Full-screen transition
+
+## Testimonials
+
+* Editorial quote reveal
+* Video mask
+* Text-and-image crossfade
+
+## Forms
+
+* Multi-step progress
+* Smooth validation states
+* Selection animation
+* Confirmation transition
+
+## Footer
+
+* Large logo reveal
+* Architectural grid closure
+* Final statement animation
+
+All animations must:
+
+* Remain smooth at 60fps where possible
+* Respect `prefers-reduced-motion`
+* Avoid blocking interaction
+* Be optimized for mobile
+* Avoid excessive scroll-jacking
+* Use transforms and opacity where possible
+* Be meaningful to the section
+* Support RTL correctly
+
+---
+
+# 26. Micro-interactions
+
+Add refined micro-interactions such as:
+
+* Magnetic buttons
+* Animated underline navigation
+* Custom cursor on desktop
+* Cursor labels such as “View Project”
+* Image reveal on project-name hover
+* Button fill transitions
+* Link arrow movement
+* Smooth language switch
+* Filter-state transitions
+* Form field focus animations
+* Floor-plan hover states
+* Video play interaction
+* Image gallery drag feedback
+* Project-status indicators
+* Animated location coordinates
+* Subtle page-transition overlay
+
+The custom cursor must be disabled on touch devices.
+
+---
+
+# 27. Page transitions
+
+Create premium GSAP page transitions.
+
+Examples:
+
+* Avia monogram expands as a mask
+* Architectural grid closes and opens
+* Project image becomes the next page hero
+* Page title slides behind a textured layer
+
+Transitions must remain fast enough to avoid frustrating the user.
+
+Include a graceful fallback if JavaScript is disabled.
+
+---
+
+# 28. Imagery requirements
+
+Prioritize authentic Avia project imagery from the existing website and social media where legally and technically possible.
+
+Supplement with carefully selected premium images and videos from:
+
+* Unsplash
+* Pexels
+* High-quality architectural image sources
+* High-end residential interior photography
+* Riyadh city visuals
+* Premium material photography
+* Lifestyle visuals suitable for Saudi Arabia
+
+Image direction:
+
+* Contemporary villas
+* Premium apartments
+* Modern Riyadh residences
+* Natural stone façades
+* Warm interior lighting
+* Architectural shadows
+* Large windows
+* Landscaping
+* Evening exterior photography
+* Refined kitchens and bathrooms
+* Modern family living
+* Riyadh skyline
+* Northern Riyadh neighborhoods
+* Construction details
+* Material close-ups
+
+Avoid:
+
+* Western suburban homes that do not match Riyadh
+* Cheap-looking stock images
+* Unrealistic mansions
+* Overly staged families
+* Visually inconsistent architecture
+* Low-resolution images
+* Generic office towers
+* Images that misrepresent Avia’s actual developments
+
+Use responsive images with:
+
+* `srcset`
+* WebP or AVIF where possible
+* Lazy loading
+* Proper aspect ratios
+* Meaningful alt text
+* Width and height attributes to reduce layout shift
+
+---
+
+# 29. Form and validation requirements
+
+All forms must include:
+
+* Client-side validation
+* Clear field labels
+* Error messages
+* Success message
+* Loading state
+* Disabled submission state
+* Mobile-friendly controls
+* Accessible focus states
+* Consent checkbox
+* Privacy-policy link
+* Basic spam-prevention placeholder
+* Saudi mobile-number validation
+* Email validation
+* Required-field validation
+
+Use a Saudi number format such as:
+
+`+966 5X XXX XXXX`
+
+Do not rely solely on placeholders.
+
+---
+
+# 30. SEO requirements
+
+Implement:
+
+* Unique page titles
+* Meta descriptions
+* Canonical tags
+* Open Graph tags
+* Twitter/X cards
+* Semantic heading hierarchy
+* Descriptive URLs
+* Breadcrumb schema
+* Organization schema
+* LocalBusiness schema where appropriate
+* RealEstateListing schema where appropriate
+* Article schema
+* FAQ schema
+* Image alt text
+* Sitemap placeholder
+* Robots.txt placeholder
+* Arabic and English hreflang structure
+
+Suggested URL structure:
+
+* `/en/`
+* `/ar/`
+* `/en/about`
+* `/ar/about`
+* `/en/projects`
+* `/ar/projects`
+* `/en/projects/avia-8`
+* `/ar/projects/avia-8`
+* `/en/locations/al-narjis`
+* `/ar/locations/al-narjis`
+
+---
+
+# 31. Accessibility requirements
+
+Target WCAG 2.1 AA standards.
+
+Include:
+
+* Keyboard navigation
+* Visible focus states
+* Accessible menus
+* Accessible modals
+* ARIA labels
+* Sufficient contrast
+* Reduced-motion support
+* Proper button elements
+* Form labels
+* Error announcements
+* Skip-to-content link
+* Captions or transcript placeholders for videos
+* Touch-friendly targets
+* Accessible sliders
+* Logical tab order
+
+Luxury must never come at the expense of usability.
+
+---
+
+# 32. Performance requirements
+
+Optimize for strong Core Web Vitals.
+
+Requirements:
+
+* Avoid oversized JavaScript bundles
+* Defer non-critical scripts
+* Lazy-load images and videos
+* Compress media
+* Use poster images for video
+* Load video only when needed
+* Preload key fonts responsibly
+* Use font-display swap
+* Minimize layout shift
+* Use CSS variables
+* Avoid excessive DOM elements
+* Destroy ScrollTrigger instances where necessary
+* Refresh ScrollTrigger after language or layout changes
+* Optimize mobile animation intensity
+* Avoid multiple autoplay videos loading simultaneously
+
+Include a lightweight preloader only for the homepage and project cinematic pages.
+
+Do not use a long decorative loading screen.
+
+---
+
+# 33. Responsive requirements
+
+The website must be fully responsive across:
+
+* 320px mobile
+* 375px mobile
+* 430px mobile
+* 768px tablet
+* 1024px tablet
+* 1280px laptop
+* 1440px desktop
+* 1920px large desktop
+* Ultra-wide screens
+
+Test:
+
+* English and Arabic
+* Portrait and landscape
+* Touch devices
+* Safari
+* Chrome
+* Edge
+* Firefox
+
+Mobile layouts must be redesigned thoughtfully, not merely stacked versions of desktop.
+
+On mobile:
+
+* Reduce decorative animation
+* Keep typography readable
+* Make buttons full-width where appropriate
+* Maintain image impact
+* Preserve premium spacing
+* Keep WhatsApp and viewing actions accessible
+* Prevent horizontal overflow
+* Ensure RTL components remain correct
+
+---
+
+# 34. Bootstrap usage
+
+Use Bootstrap for:
+
+* Grid
+* Containers
+* Responsive utilities
+* Basic form layout
+* Breakpoints
+* Selected spacing utilities
+
+Do not let the website visually resemble Bootstrap.
+
+Create custom:
+
+* Buttons
+* Navigation
+* Project layouts
+* Cards
+* Forms
+* Accordions
+* Tabs
+* Modals
+* Filters
+* Off-canvas menu
+* Sliders
+* Typography system
+
+Avoid default Bootstrap blue, default shadows, default border radii, and default component styling.
+
+---
+
+# 35. Suggested project structure
+
+```text
+avia-demo/
+│
+├── index.html
+├── about.html
+├── projects.html
+├── project-detail.html
+├── locations.html
+├── quality.html
+├── lifestyle.html
+├── investment.html
+├── insights.html
+├── article.html
+├── contact.html
+├── book-viewing.html
+├── customer-care.html
+├── privacy.html
+├── terms.html
+├── 404.html
+│
+├── assets/
+│   ├── css/
+│   │   ├── bootstrap.min.css
+│   │   ├── base.css
+│   │   ├── components.css
+│   │   ├── animations.css
+│   │   ├── responsive.css
+│   │   └── rtl.css
+│   │
+│   ├── js/
+│   │   ├── bootstrap.bundle.min.js
+│   │   ├── gsap.min.js
+│   │   ├── ScrollTrigger.min.js
+│   │   ├── lenis.min.js
+│   │   ├── translations.js
+│   │   ├── data.js
+│   │   ├── animations.js
+│   │   ├── forms.js
+│   │   ├── projects.js
+│   │   └── main.js
+│   │
+│   ├── images/
+│   ├── videos/
+│   ├── icons/
+│   └── documents/
+│
+└── README.md
+```
+
+---
+
+# 36. Data structure
+
+Create reusable JavaScript data objects for:
+
+* Projects
+* Units
+* Locations
+* Amenities
+* Construction progress
+* Articles
+* Testimonials
+* Downloads
+* Form options
+
+Example project data should include:
+
+```javascript
+{
+  id: "avia-8",
+  nameEn: "Avia 8",
+  nameAr: "أفيا 8",
+  districtEn: "Al Yasmeen",
+  districtAr: "حي الياسمين",
+  statusEn: "Available",
+  statusAr: "متاح",
+  typeEn: "Residential Development",
+  typeAr: "مشروع سكني",
+  areaRange: "180–320 m²",
+  bedrooms: "3–5",
+  completion: "Demo Information",
+  featured: true
+}
+```
+
+Clearly identify fictional demo values inside comments or content labels.
+
+---
+
+# 37. Required reusable components
+
+Create reusable versions of:
+
+* Header
+* Full-screen menu
+* Language switcher
+* Breadcrumbs
+* Project status label
+* Project preview
+* Filter controls
+* Project facts
+* Unit comparison
+* Gallery
+* Video player
+* Location map
+* Construction progress
+* Brochure download
+* Testimonial
+* Article preview
+* Newsletter
+* Viewing form
+* WhatsApp action
+* Sticky project actions
+* Footer
+* Cookie consent
+* Back-to-top control
+* Page-transition overlay
+
+---
+
+# 38. Conversion strategy
+
+Place conversion actions naturally throughout the website.
+
+Primary CTA:
+
+* Book a Private Viewing
+* احجز موعد معاينة خاصة
+
+Secondary CTAs:
+
+* Explore Developments
+* Discover Available Units
+* Download Brochure
+* Request a Callback
+* Speak with an Advisor
+* Contact via WhatsApp
+
+Use project-specific WhatsApp messages such as:
+
+English:
+
+“Hello Avia, I would like to enquire about available units in Avia 8.”
+
+Arabic:
+
+“السلام عليكم، أرغب بالاستفسار عن الوحدات المتاحة في مشروع أفيا 8.”
+
+Do not place aggressive popups immediately after page load.
+
+Use a subtle exit-intent or delayed enquiry panel only on selected desktop pages.
+
+---
+
+# 39. Final design quality benchmark
+
+The finished website must feel:
+
+* More premium than the existing Avia website
+* More informative than the existing Avia website
+* More conversion-focused than the existing Avia website
+* More cinematic than a standard developer website
+* More editorial than a property portal
+* More usable than an experimental design showcase
+* More distinctive than previous demo projects
+* Suitable for presentation to a serious Saudi real-estate developer
+* Suitable for an international design-award submission
+* Credible on both desktop and mobile
+* Equally premium in English and Arabic
+
+The website should immediately make the viewer feel that Avia develops high-value residences with thoughtful architecture and uncompromising attention to detail.
+
+---
+
+# 40. Final output requirements
+
+Deliver:
+
+* Complete working multi-page website
+* All HTML pages
+* Shared CSS files
+* Shared JavaScript files
+* Working English and Arabic language switch
+* Complete RTL support
+* Working responsive navigation
+* Working GSAP animations
+* Working project filters
+* Working project gallery
+* Working project-detail interactions
+* Working forms with validation
+* Working viewing-booking flow
+* Working contact and customer-care interfaces
+* Working desktop and mobile layouts
+* Sample project and unit data
+* Clear comments in the code
+* No missing sections
+* No placeholder sections left visually unfinished
+* No broken image URLs
+* No console errors
+* No horizontal mobile overflow
+* No repeated section designs
+* No repetitive animation patterns
+* No default Bootstrap appearance
+
+Start by building the full design system and shared components, then complete the homepage, followed by all internal pages.
+
+The final result must be a highly polished, luxury real-estate digital experience that represents Avia as a modern Saudi developer with international ambition.

@@ -1,0 +1,118 @@
+@media (max-width: 1200px) {
+  .primary-nav { gap:1rem; }
+  .header-cta { display:none; }
+  .metrics-shell { grid-template-columns:repeat(2,1fr); }
+  .metric:nth-child(2) { border-right:0; }
+  .metric:nth-child(-n+2) { border-bottom:1px solid var(--line); }
+  .residence-grid { grid-template-columns:repeat(2,1fr); }
+  .filter-bar { grid-template-columns:repeat(3,1fr); }
+  .project-card, .project-card:nth-child(3n), .project-card:nth-child(3n+1) { grid-column:span 6; }
+  .team-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media (max-width: 991px) {
+  .primary-nav { display:none; }
+  .menu-toggle { display:block; }
+  .header-inner { grid-template-columns:auto 1fr auto; }
+  .header-actions { justify-self:end; }
+  .mobile-menu-inner { grid-template-columns:1fr; align-content:center; }
+  .mobile-menu-media { display:none; }
+  .hero-content { padding-bottom:2rem; }
+  .hero-meta { margin-top:2.5rem; }
+  .manifesto-layout, .split-editorial, .hotspot-layout, .map-experience, .story-stage, .construction-layout, .contact-layout, .quality-diagram { grid-template-columns:1fr; }
+  .manifesto-image { height:55vh; }
+  .hotspot-canvas { min-height:600px; }
+  .map-canvas { min-height:540px; }
+  .story-portrait { min-height:520px; }
+  .process-list { grid-template-columns:repeat(2,1fr); }
+  .editorial-grid { grid-template-columns:1fr; }
+  .article-feature { min-height:620px; }
+  .project-scene-content { grid-template-columns:1fr; }
+  .project-facts { grid-template-columns:repeat(3,1fr); }
+  .project-gallery { grid-template-columns:1fr; grid-template-rows:520px 320px 320px; }
+  .project-gallery figure:first-child { grid-row:auto; }
+  .floorplan-shell { grid-template-columns:1fr; }
+  .floorplan-controls { border-right:0; border-bottom:1px solid var(--line); }
+  .location-cards, .quality-system-grid, .insights-grid { grid-template-columns:repeat(2,1fr); }
+  .article-shell { grid-template-columns:1fr; }
+  .article-toc, .article-share { position:static; }
+  .contact-paths { grid-template-columns:repeat(2,1fr); }
+  .contact-path:nth-child(2) { border-right:0; }
+  .contact-path:nth-child(-n+2) { border-bottom:1px solid var(--line); }
+  .booking-shell { grid-template-columns:1fr; }
+  .booking-aside { min-height:45vh; padding-top:calc(var(--header-h) + 2rem); }
+  .footer-grid { grid-template-columns:repeat(2,1fr); }
+  .logo-wall { grid-template-columns:repeat(3,1fr); }
+  .timeline-item { grid-template-columns:110px 1fr; }
+  .timeline-item > :last-child { grid-column:2; }
+  .story-strip .story-block:nth-child(n) { grid-column:1/-1; margin-top:0; }
+}
+
+@media (max-width: 767px) {
+  .brand-word { display:none; }
+  .lang-toggle { padding:.35rem; }
+  .hero { min-height:92svh; }
+  .hero-copy { max-width:90%; }
+  .hero-actions { display:grid; grid-template-columns:1fr 1fr; }
+  .hero-meta { align-items:center; }
+  .hero-stat { display:none; }
+  .metrics-shell, .residence-grid, .location-cards, .quality-system-grid, .insights-grid { grid-template-columns:1fr; }
+  .metric { border-right:0; border-bottom:1px solid var(--line); min-height:220px; }
+  .metric:last-child { border-bottom:0; }
+  .filter-bar { grid-template-columns:1fr 1fr; }
+  .filter-reset { min-height:58px; }
+  .material-card { width:82vw; min-width:280px; }
+  .material-card .media { min-height:390px; height:55vh; }
+  .lifestyle-collage { grid-template-columns:1fr 1fr; grid-template-rows:420px 260px 300px; }
+  .lifestyle-cell:first-child { grid-column:1/3; grid-row:auto; }
+  .lifestyle-cell:nth-child(4) { grid-column:1/3; }
+  .travel-grid { grid-template-columns:1fr; }
+  .film-frame { width:92vw; height:65vh; }
+  .film-play { width:72px; height:72px; }
+  .process-list { grid-template-columns:1fr; }
+  .project-card, .project-card:nth-child(3n), .project-card:nth-child(3n+1) { grid-column:1/-1; min-height:520px; }
+  .projects-grid { display:block; }
+  .project-card { margin-bottom:1rem; }
+  .project-facts { grid-template-columns:repeat(2,1fr); }
+  .project-fact:nth-child(even) { border-right:0; }
+  .project-gallery { grid-template-rows:440px 280px 280px; }
+  .floorplan-view { padding:1rem; min-height:430px; }
+  .sticky-actions { left:0; right:0; bottom:0; transform:none; overflow:auto; }
+  .sticky-actions a { flex:1; white-space:nowrap; text-align:center; }
+  .team-grid { grid-template-columns:1fr 1fr; }
+  .logo-wall { grid-template-columns:repeat(2,1fr); }
+  .value-row { grid-template-columns:60px 1fr; }
+  .value-row > :last-child { grid-column:2; }
+  .timeline-item { grid-template-columns:1fr; gap:.5rem; }
+  .timeline-item > :last-child { grid-column:auto; }
+  .investment-step { grid-template-columns:70px 1fr; }
+  .investment-step > :last-child { grid-column:2; }
+  .contact-paths { grid-template-columns:1fr; }
+  .contact-path { border-right:0; border-bottom:1px solid var(--line); }
+  .contact-aside, .contact-form { padding:2rem; }
+  .booking-main { padding-inline:1.2rem; }
+  .choice-grid { grid-template-columns:1fr; }
+  .footer-grid { grid-template-columns:1fr; }
+  .footer-bottom { flex-direction:column; }
+  .footer-wordmark { font-size:36vw; }
+}
+
+@media (max-width: 575px) {
+  .header-actions .btn-luxe { display:none; }
+  .hero-actions { grid-template-columns:1fr; }
+  .hero-title { max-width:100%; }
+  .hero-meta { justify-content:flex-end; }
+  .manifesto-words { font-size:3rem; }
+  .hotspot-canvas { min-height:460px; }
+  .map-canvas { min-height:430px; }
+  .project-scene-title { font-size:3.8rem; }
+  .project-scene-content { left:1rem; right:1rem; bottom:3rem; }
+  .project-index { top:90px; }
+  .project-facts { grid-template-columns:1fr 1fr; }
+  .project-gallery { grid-template-rows:340px 230px 230px; }
+  .team-grid { grid-template-columns:1fr; }
+  .logo-wall { grid-template-columns:1fr 1fr; }
+  .booking-nav { flex-direction:column; }
+  .booking-nav .btn-luxe { width:100%; }
+  .cookie-banner { flex-direction:column; align-items:stretch; }
+}
